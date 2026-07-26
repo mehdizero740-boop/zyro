@@ -5,9 +5,8 @@ import Image from "next/image";
 
 const IMAGES = [
   { src: "/images/hero-scooter-brest.png", span: "lg:col-span-2 lg:row-span-2" },
-  { src: "/images/hero-scooter-brest.png", span: "" },
-  { src: "/images/hero-scooter-brest.png", span: "" },
-  { src: "/images/hero-scooter-brest.png", span: "lg:col-span-2" },
+  { src: "/images/scooter-image2.PNG", span: "lg:col-span-2" },
+  { src: "/images/scooter-images.PNG", span: "lg:col-span-2" },
 ];
 
 export function Gallery() {
